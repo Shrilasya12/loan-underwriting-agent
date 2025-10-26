@@ -142,5 +142,5 @@ Want to test your own applications? Edit `main.py` and add to the `custom_test_c
 
 
 **Built by Shrilasya Alapati**  
-For Athena Intelligence Technical Assessment  
+For Athena  Technical Assessment  
 October 2025
