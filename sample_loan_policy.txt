@@ -1,0 +1,55 @@
+LOAN APPROVAL GUIDELINES
+========================
+
+Credit Score Requirements:
+- Score >= 720: Low risk (approve if debt-to-income < 40%)
+- Score 650-719: Medium risk (approve if debt-to-income < 30%)
+- Score < 650: High risk (deny unless income > $150,000/year)
+
+Income Requirements:
+- Minimum annual income: $35,000
+- Must be employed for at least 12 months
+- Income must be verifiable through tax returns or pay stubs
+
+Debt-to-Income Ratio (DTI):
+- Maximum DTI: 40% for low-risk applicants
+- Maximum DTI: 30% for medium-risk applicants
+- High-risk applicants: evaluated on case-by-case basis
+
+DTI Calculation:
+- DTI = (Total Monthly Debt Payments × 12) / Annual Income × 100
+- Include: mortgage, car loans, credit cards, student loans
+- Exclude: utilities, insurance, phone bills
+
+Employment Requirements:
+- Standard applicants: Minimum 12 months continuous employment
+- Self-employed applicants: Minimum 24 months business operation history
+- Recent job changes: May require additional documentation
+
+Special Cases:
+- First-time homebuyers: Add 5% leniency to DTI limits
+  (e.g., medium-risk DTI limit becomes 35% instead of 30%)
+- Self-employed applicants: Require 24 months employment history
+  instead of standard 12 months
+- Military service members: May waive employment duration requirement
+
+Automatic Denials:
+- Credit score below 600 (unless exceptional circumstances)
+- DTI ratio above maximum threshold for risk category
+- Annual income below $35,000
+- Employment history less than required minimum
+- Recent bankruptcy (within 2 years)
+- Outstanding tax liens
+
+Manual Review Required:
+- Credit score between 600-649 with income over $100,000
+- DTI ratio within 2% of threshold
+- Self-employed with variable income
+- Multiple recent credit inquiries
+- Co-applicants with significantly different credit profiles
+
+Additional Notes:
+- All decisions must comply with Fair Lending laws
+- Document all reasoning for decisions
+- Denied applications should include specific reasons
+- Applicants have right to appeal decisions
