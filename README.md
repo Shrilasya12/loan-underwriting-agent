@@ -1,6 +1,6 @@
 # Loan Underwriting AI Agent
 
-An automated system that reads loan policy PDFs and evaluates applications. Built for the Athena Intelligence technical assessment.
+An automated system that reads loan policy PDFs and evaluates applications. 
 
 ## What It Does
 
@@ -142,5 +142,4 @@ Want to test your own applications? Edit `main.py` and add to the `custom_test_c
 
 
 **Built by Shrilasya Alapati**  
-For Athena  Technical Assessment  
 October 2025
